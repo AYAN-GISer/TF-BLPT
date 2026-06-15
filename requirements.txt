@@ -1,0 +1,11 @@
+numpy
+pandas
+geopandas
+rasterio
+shapely
+pyproj
+scipy
+scikit-image
+matplotlib
+seaborn
+

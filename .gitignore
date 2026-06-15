@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Local data and large outputs
+data/CLCD/
+data/tidal_behavior_features/
+data/annual_tidal_flat_maps/
+data/impervious_surface_maps/
+data/masked_land_cover/
+data/masked_tidal_flats/
+outputs/
+*.tif
+*.tiff
+*.img
+*.vrt
+*.aux.xml
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.gpkg
+

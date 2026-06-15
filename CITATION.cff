@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "TF-BLPT reproducible code"
+message: "If you use this code, please cite the associated manuscript and this repository."
+type: software
+authors:
+  - family-names: Chang
+    given-names: Yanfeng
+  - family-names: Zhang
+    given-names: Sha
+  - family-names: Zhang
+    given-names: Zhijie
+  - family-names: Yuan
+    given-names: Jinguo
+  - family-names: Qiao
+    given-names: Kun
+  - family-names: Luo
+    given-names: Yuanyuan
+  - family-names: Bai
+    given-names: Yun
+year: 2026
+repository-code: "https://github.com/USERNAME/TF-BLPT-BohaiBay"
+license: MIT
